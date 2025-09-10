@@ -1,0 +1,26 @@
+/* src/styles/globals.css */
+
+/* Tailwind base styles */
+@tailwind base;
+
+/* Tailwind component styles */
+@tailwind components;
+
+/* Tailwind utility classes */
+@tailwind utilities;
+
+/* Custom global styles can be added here */
+
+/* Example: smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Example: hide scrollbar with graceful fallback */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
